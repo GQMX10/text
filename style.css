@@ -446,17 +446,6 @@ a.pager-num:hover {
   letter-spacing: 0.02em;
   color: var(--text-sub);    /* 注音用次要色，不抢正文 */
 }
-/* ---------- 12. 标题下方一行字 ---------- */
-.header-note {
-  margin: 8px 0 0;
-  font-size: 18px;
-  line-height: 1.5;
-  /* 改颜色 */
-color: var(--accent); opacity: 0.85; /* 或者直接用 var(--text) 稍微加一点透明度 */
-  font-weight: 500; /* 稍微加粗，但不至于太抢眼 */
-}
-/* 如果想用主题色（砖红色），可以换成这样： */
-/* color: var(--accent); opacity: 0.85; */
 
 .header-note a {
   color: var(--accent);
